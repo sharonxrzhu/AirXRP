@@ -1,5 +1,3 @@
-An educational quadcopter platform built around the SparkFun XRP Controller and Betaflight.
-
 # AirXRP
 
 <br/>
